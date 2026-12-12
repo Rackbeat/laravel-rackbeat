@@ -76,7 +76,7 @@ trait ApiFiltering
 	 *
 	 * @return $this
 	 */
-	public function where( string $key, string $operator = null, $value = null ): self {
+	public function where( string $key, ?string $operator = null, $value = null ): self {
 		if ( func_num_args() === 1 ) {
 			$value = true;
 

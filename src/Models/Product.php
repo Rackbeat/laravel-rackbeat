@@ -19,7 +19,7 @@ class Product extends Model
 	protected $primaryKey = 'number';
 	protected $modelClass = self::class;
 
-	public function inventoryMatrix( $location_id = null, array $filter = null ) {
+	public function inventoryMatrix( $location_id = null, ?array $filter = null ) {
 		return $this->request->handleWithExceptions( function () use ( $location_id, $filter ) {
 
 			$query = '';
